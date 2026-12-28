@@ -1,0 +1,5 @@
+*.pem
+id_*
+!*.pub
+authorized_keys
+*.bak

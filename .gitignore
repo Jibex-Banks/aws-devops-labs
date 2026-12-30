@@ -3,3 +3,5 @@ id_*
 !*.pub
 authorized_keys
 *.bak
+week2/app/config/app.env
+week2/app/logs/*.log
